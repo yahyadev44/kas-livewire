@@ -1,0 +1,490 @@
+/* ========================================
+   CUSTOM STYLES FOR KAS DASHBOARD
+   Base: Bootstrap 5
+   Font: Quicksand & Inter
+======================================== */
+
+/* ========================================
+   ROOT VARIABLES
+======================================== */
+:root {
+    --primary-color: #0d6efd;
+    --secondary-color: #6c757d;
+    --success-color: #198754;
+    --danger-color: #dc3545;
+    --warning-color: #ffc107;
+    --info-color: #0dcaf0;
+    --light-bg: #f8f9fa;
+    --white: #ffffff;
+    --dark-text: #212529;
+    --muted-text: #6c757d;
+    
+    --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.08);
+    --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.1);
+    --shadow-lg: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+    
+    --border-radius: 8px;
+    --border-radius-lg: 12px;
+    --border-radius-xl: 16px;
+    
+    --transition-base: all 0.3s ease;
+    --transition-fast: all 0.2s ease;
+}
+
+/* ========================================
+   GLOBAL STYLES
+======================================== */
+body {
+    background-color: var(--light-bg);
+    font-family: 'Quicksand', sans-serif;
+    color: var(--dark-text);
+}
+
+/* ========================================
+   NAVBAR STYLES
+======================================== */
+.navbar-custom {
+    background-color: var(--white) !important;
+    box-shadow: var(--shadow-sm);
+    padding: 1rem 0;
+    transition: var(--transition-base);
+}
+
+/* Brand Styles */
+.brand-custom {
+    display: flex;
+    align-items: center;
+    font-weight: 700;
+    font-size: 1.5rem;
+    color: var(--primary-color) !important;
+    letter-spacing: -0.5px;
+    text-decoration: none;
+    transition: var(--transition-fast);
+}
+
+.brand-custom:hover {
+    transform: scale(1.05);
+}
+
+.brand-icon {
+    margin-right: 0.5rem;
+    display: inline-block;
+}
+
+.brand-text {
+    display: inline-block;
+}
+
+/* Navbar Toggle */
+.toggler-custom {
+    border: none;
+    padding: 0.5rem;
+    transition: var(--transition-fast);
+}
+
+.toggler-custom:focus {
+    box-shadow: none;
+    outline: none;
+}
+
+.toggler-custom:hover {
+    background-color: var(--light-bg);
+    border-radius: var(--border-radius);
+}
+
+.navbar-toggler-icon {
+    width: 1.5em;
+    height: 1.5em;
+}
+
+/* Nav Links */
+.nav-link-custom {
+    display: flex;
+    align-items: center;
+    font-weight: 500;
+    color: var(--muted-text) !important;
+    margin: 0 0.5rem;
+    padding: 0.5rem 1rem !important;
+    border-radius: var(--border-radius);
+    transition: var(--transition-fast);
+    text-decoration: none;
+}
+
+.nav-link-custom:hover {
+    color: var(--primary-color) !important;
+    background-color: #f0f7ff;
+    transform: translateY(-2px);
+}
+
+.nav-link-custom.active {
+    color: var(--primary-color) !important;
+    background-color: #e7f3ff;
+    font-weight: 600;
+}
+
+.nav-icon {
+    margin-right: 0.5rem;
+}
+
+/* Dropdown Menu */
+.dropdown-custom {
+    border: none;
+    box-shadow: var(--shadow-md);
+    border-radius: var(--border-radius-lg);
+    margin-top: 0.5rem;
+    padding: 0.5rem;
+    min-width: 200px;
+}
+
+.dropdown-item-custom {
+    display: flex;
+    align-items: center;
+    padding: 0.75rem 1.25rem;
+    font-weight: 500;
+    color: var(--muted-text);
+    transition: var(--transition-fast);
+    border-radius: var(--border-radius);
+    margin: 0.25rem 0;
+}
+
+.dropdown-item-custom:hover {
+    background-color: #f0f7ff;
+    color: var(--primary-color);
+    transform: translateX(5px);
+}
+
+.dropdown-icon {
+    margin-right: 0.75rem;
+}
+
+.dropdown-divider {
+    margin: 0.5rem 0;
+    opacity: 0.1;
+}
+
+/* User Profile */
+.user-profile {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.25rem 0.75rem;
+    border-radius: 50px;
+    transition: var(--transition-fast);
+    cursor: pointer;
+}
+
+.user-profile:hover {
+    background-color: var(--light-bg);
+}
+
+.user-avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--white);
+    font-weight: 600;
+    font-size: 0.875rem;
+    box-shadow: 0 2px 8px rgba(102, 126, 234, 0.4);
+}
+
+.user-name {
+    font-weight: 600;
+    color: var(--dark-text);
+}
+
+/* Notification Badge */
+.notification-badge {
+    position: relative;
+    padding: 0.5rem !important;
+}
+
+.notification-badge:hover {
+    background-color: #fff3cd !important;
+}
+
+.notification-count {
+    position: absolute;
+    top: 0;
+    right: 0;
+    padding: 0.25rem 0.4rem;
+    border-radius: 50%;
+    font-size: 0.65rem;
+    font-weight: 700;
+    box-shadow: 0 2px 4px rgba(220, 53, 69, 0.3);
+}
+
+/* ========================================
+   DASHBOARD CARDS
+======================================== */
+.card {
+    border: none;
+    border-radius: var(--border-radius-lg);
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition-fast);
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+
+.card-body {
+    padding: 1.5rem;
+}
+
+/* Stats Card Icon Background */
+.bg-primary.bg-opacity-10 {
+    background-color: #e7f3ff !important;
+}
+
+.bg-success.bg-opacity-10 {
+    background-color: #d1f4e0 !important;
+}
+
+.bg-warning.bg-opacity-10 {
+    background-color: #fff3cd !important;
+}
+
+.bg-info.bg-opacity-10 {
+    background-color: #cff4fc !important;
+}
+
+.bg-danger.bg-opacity-10 {
+    background-color: #f8d7da !important;
+}
+
+/* Badge Styles */
+.badge {
+    font-weight: 600;
+    padding: 0.375rem 0.75rem;
+    border-radius: var(--border-radius);
+    font-size: 0.75rem;
+}
+
+/* ========================================
+   TABLE STYLES
+======================================== */
+.table {
+    margin-bottom: 0;
+}
+
+.table > tbody > tr {
+    transition: var(--transition-fast);
+}
+
+.table > tbody > tr:hover {
+    background-color: #f8f9fa;
+    transform: scale(1.01);
+}
+
+.table-hover > tbody > tr:hover {
+    --bs-table-accent-bg: #f8f9fa;
+}
+
+.table-light {
+    --bs-table-bg: #f8f9fa;
+}
+
+/* ========================================
+   BUTTON STYLES
+======================================== */
+.btn {
+    font-weight: 600;
+    border-radius: var(--border-radius);
+    padding: 0.5rem 1.25rem;
+    transition: var(--transition-fast);
+    border: none;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+.btn:active {
+    transform: translateY(0);
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #5568d3 0%, #63408a 100%);
+}
+
+.btn-outline-primary {
+    border: 2px solid var(--primary-color);
+    color: var(--primary-color);
+    background-color: transparent;
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--primary-color);
+    color: var(--white);
+    border-color: var(--primary-color);
+}
+
+.btn-sm {
+    padding: 0.375rem 1rem;
+    font-size: 0.875rem;
+}
+
+/* ========================================
+   TIMELINE / ACTIVITY
+======================================== */
+.timeline {
+    padding-left: 0;
+}
+
+.timeline .d-flex {
+    position: relative;
+}
+
+.timeline .d-flex:not(:last-child)::after {
+    content: '';
+    position: absolute;
+    left: 16px;
+    top: 40px;
+    width: 2px;
+    height: calc(100% - 20px);
+    background-color: #e9ecef;
+}
+
+/* ========================================
+   QUICK ACTIONS
+======================================== */
+.d-grid.gap-2 > .btn {
+    font-weight: 600;
+}
+
+/* ========================================
+   RESPONSIVE STYLES
+======================================== */
+@media (max-width: 991.98px) {
+    .navbar-collapse {
+        padding: 1rem 0;
+        margin-top: 1rem;
+        border-top: 1px solid #e9ecef;
+    }
+
+    .nav-link-custom {
+        margin: 0.25rem 0;
+    }
+
+    .dropdown-custom {
+        border: none;
+        box-shadow: none;
+        padding-left: 1rem;
+        margin-top: 0;
+    }
+
+    .user-profile {
+        justify-content: flex-start;
+        padding: 0.5rem 0;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .card {
+        margin-bottom: 1rem;
+    }
+
+    .table-responsive {
+        font-size: 0.875rem;
+    }
+}
+
+/* ========================================
+   UTILITY CLASSES
+======================================== */
+.fw-semibold {
+    font-weight: 600 !important;
+}
+
+.text-muted {
+    color: var(--muted-text) !important;
+}
+
+.shadow-sm {
+    box-shadow: var(--shadow-sm) !important;
+}
+
+.shadow-md {
+    box-shadow: var(--shadow-md) !important;
+}
+
+.rounded-custom {
+    border-radius: var(--border-radius-lg) !important;
+}
+
+/* ========================================
+   ANIMATIONS
+======================================== */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.card {
+    animation: fadeIn 0.5s ease-out;
+}
+
+/* Stagger animation for multiple cards */
+.col-md-3:nth-child(1) .card { animation-delay: 0.1s; }
+.col-md-3:nth-child(2) .card { animation-delay: 0.2s; }
+.col-md-3:nth-child(3) .card { animation-delay: 0.3s; }
+.col-md-3:nth-child(4) .card { animation-delay: 0.4s; }
+
+/* ========================================
+   SCROLLBAR CUSTOM
+======================================== */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--light-bg);
+}
+
+::-webkit-scrollbar-thumb {
+    background: #cbd5e0;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #a0aec0;
+}
+
+/* ========================================
+   LOADING STATES
+======================================== */
+.loading {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+/* ========================================
+   FOCUS STATES
+======================================== */
+*:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(13, 110, 253, 0.15);
+}
+
+.btn:focus,
+.nav-link:focus {
+    box-shadow: 0 0 0 3px rgba(13, 110, 253, 0.15);
+}
