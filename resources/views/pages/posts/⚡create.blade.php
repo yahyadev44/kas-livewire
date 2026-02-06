@@ -87,7 +87,7 @@ new class extends Component {
                             @enderror
                         </div>
 
-                        <button type="submit" class="btn btn-md btn-primary">SAVE</button>
+                        <button type="submit" class="btn btn-md btn-primary">Simpan</button>
                         <a href="/posts" wire:navigate class="btn btn-md btn-secondary">BACK</a>
 
                     </form>
